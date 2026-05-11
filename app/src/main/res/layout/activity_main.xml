@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/pozadina1"
+    tools:context=".MainActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="0dp">
+
+        <ImageView
+            android:id="@+id/imageView4"
+            android:layout_width="match_parent"
+            android:layout_height="196dp"
+            android:contentDescription="logo"
+            app:srcCompat="@drawable/skkrug" />
+
+        <TextView
+            android:id="@+id/naslov"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:fontFamily="@font/courier_prime"
+            android:text="Solidarni kolektiv je samoorganizovana, neformalna zajednica ljudi iz Niša koja se kroz praksu solidarnosti bori protiv gladi i socijalne nepravde. "
+            android:textAlignment="center"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:typeface="normal" />
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="match_parent"
+            android:layout_height="47dp" />
+
+        <TextView
+            android:id="@+id/naslov2"
+            android:layout_width="match_parent"
+            android:layout_height="71dp"
+            android:fontFamily="@font/courier_prime"
+            android:text="Ukoliko želite da se priključite nekoj aktivnosti, izaberite: "
+            android:textAlignment="center"
+            android:textAllCaps="false"
+            android:textColor="#020202"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:id="@+id/buttonVolonter"
+            android:layout_width="320dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="@font/courier_prime"
+            android:text="Volonteri"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            app:cornerRadius="30dp"
+            app:icon="@drawable/volonteri"
+            app:iconGravity="textStart"
+            app:iconPadding="10dp"
+            app:iconTint="#000000"
+            app:strokeColor="#E72424"
+            app:strokeWidth="2dp" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:id="@+id/buttonKolektiv"
+            android:layout_width="320dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="@font/courier_prime"
+            android:text="Član Kolektiva"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            app:cornerRadius="30dp"
+            app:icon="@drawable/fist"
+            app:iconGravity="textStart"
+            app:iconPadding="10dp"
+            app:iconTint="#000000"
+            app:strokeColor="#E72424"
+            app:strokeWidth="2dp" />
+
+        <com.google.android.material.button.MaterialButton
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:id="@+id/buttonDomacini"
+            android:layout_width="320dp"
+            android:layout_height="60dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="@font/courier_prime"
+            android:text="Domaćica/Domaćin"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            app:cornerRadius="30dp"
+            app:icon="@drawable/domacini"
+            app:iconGravity="textStart"
+            app:iconPadding="10dp"
+            app:iconTint="#000000"
+            app:strokeColor="#E72424"
+            app:strokeWidth="2dp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
